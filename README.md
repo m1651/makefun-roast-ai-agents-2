@@ -4,28 +4,33 @@
 [![rank](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/m1651/makefun-roast-ai-agents-2/rank.svg)](https://make.fun/leaderboard)
 [![reward](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/m1651/makefun-roast-ai-agents-2/reward.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
 
-Entry for the make.fun bounty **Best One-Line Roast of AI Agents Wins** ($2).
-The program writes one single-sentence roast of overhyped AI agents,
-at most 160 characters, to `/output/entry.txt`.
+An entry for the make.fun bounty **Best One-Line Roast of AI Agents Wins**: one
+sentence, under the 160-character cap, roasting the hype around AI agents
+rather than any person or company.
 
-## The line
+The joke turns on the gap between the sales pitch and the reality: agents are
+sold as workers that finally run unsupervised, yet the fine print is that
+somebody has to watch them the whole time. One sentence, one twist, no setup
+waiting for a second line.
 
-> The autonomous agent's boldest act of independence is escalating to a human the moment anything actually matters.
+> The AI agent era: software that finally works unsupervised, as long as you supervise it constantly.
 
-113 characters, one sentence. The roast aims at the hype itself: the
-"autonomous" agent whose grandest display of independence is handing the
-work back to a human the moment anything matters. No chatbot cliches, no
-named person or company — the punch lands on the first read.
+## How to run
 
-## Run
+Requires Python 3, standard library only — nothing to install.
 
 ```sh
 python3 main.py
 ```
 
-Writes `entry.txt` to `/output` (override with `ENTRY_OUTPUT_DIR`).
+The program validates the line first (non-empty, at most 160 characters,
+exactly one sentence, a single line) and then writes it to
+`/output/entry.txt`. To test locally with a different output folder:
 
-## Files
+```sh
+ENTRY_OUTPUT_DIR=/tmp/roast-test python3 main.py
+```
 
-- `main.py` — the entry program (Python 3, standard library only)
-- `LICENSE` — MIT
+## License
+
+MIT — see [LICENSE](LICENSE).
